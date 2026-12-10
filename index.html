@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>OpenIoT Monitor</title><link rel="stylesheet" href="/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<header><div><span class="eyebrow">OPEN SOURCE · IOT OBSERVABILITY</span><h1>OpenIoT <em>Monitor</em></h1><p>Devices, telemetry and energy — in one place.</p></div><button id="refresh">↻ Refresh</button></header>
+<main>
+  <section class="metrics">
+    <article><span>Registered devices</span><strong id="deviceCount">—</strong></article>
+    <article><span>Reporting devices</span><strong id="activeCount">—</strong></article>
+    <article><span>Active alerts</span><strong id="alertCount">—</strong></article>
+  </section>
+  <section class="panel"><div class="section-head"><div><span class="eyebrow">INVENTORY</span><h2>Your devices</h2></div><button class="primary" id="addDevice">＋ Add device</button></div><div id="devices" class="device-grid"><p>Loading devices…</p></div></section>
+  <section class="panel"><div class="section-head"><div><span class="eyebrow">LIVE TELEMETRY</span><h2>Recent readings</h2></div><select id="deviceSelect"><option value="">Select a device</option></select></div><div class="chart-wrap"><canvas id="telemetryChart"></canvas></div><p class="hint">The chart shows recent temperature and power readings for the selected device.</p></section>
+  <section class="panel"><div class="section-head"><div><span class="eyebrow">ATTENTION</span><h2>Threshold alerts</h2></div></div><div id="alerts" class="alerts"><p>No alerts loaded.</p></div></section>
+</main>
+<footer>OpenIoT Monitor <span>Built for learning, experimentation and community contributions.</span></footer>
+<script src="/app.js"></script>
+</body></html>
